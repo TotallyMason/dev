@@ -1,0 +1,18 @@
+build/
+DerivedData/
+*.xcuserstate
+xcuserdata/
+.DS_Store
+
+# Local simulator screenshots / verification artifacts
+screenshot-*.png
+.env
+
+# Cached Rapier build used by the aircraft speed test
+tools/rapier.js
+
+# Node dependencies
+server/node_modules/
+
+# Worker dependencies
+worker/node_modules/
